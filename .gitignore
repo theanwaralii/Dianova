@@ -1,0 +1,13 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# ML models
+*.pkl
+
+# macOS
+.DS_Store
+
+# Env files
+.env
